@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Login Page</h1>
+
+  <form id="loginForm">
+    <div>
+      <input type="email" id="email" placeholder="Enter your email" autocomplete="email" required>
+    </div>
+    <div>
+      <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password" required>
+    </div>
+    <div>
+      <button type="submit">Sign in</button>
+      
+<p><a href="register.html">Create an account</a></p>
+      
+<button type="button" id="googleBtn">Sign in with Google</button>
+    </div>
+    <p id="errorMessage"></p>
+  </form>
+
+  <script type="module" src="app.js"> </script>
+</body>
+</html>
