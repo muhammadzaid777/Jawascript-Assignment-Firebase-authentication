@@ -1,7 +1,7 @@
   import { auth, onAuthStateChanged, signOut, deleteUser } from "./config.js";
   onAuthStateChanged(auth, (user) => {
     if (!user) {
-      window.location.replace("login.html"); 
+      window.location.replace("index.html"); 
     }
   });
   const logoutUser = async () => {
